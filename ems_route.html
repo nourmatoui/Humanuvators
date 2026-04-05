@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_b6bdc792ab48b3cd27ced2234e8b1b0f {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_b6bdc792ab48b3cd27ced2234e8b1b0f" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_b6bdc792ab48b3cd27ced2234e8b1b0f = L.map(
+                "map_b6bdc792ab48b3cd27ced2234e8b1b0f",
+                {
+                    center: [36.8781, 10.3247],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 13,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_e5923d5593098fe7cc30f37c2ce44ca1 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_e5923d5593098fe7cc30f37c2ce44ca1.addTo(map_b6bdc792ab48b3cd27ced2234e8b1b0f);
+        
+    
+            var poly_line_9ec5b9389e7b7aa9e4b867b622b3ecbb = L.polyline(
+                [[36.8780807, 10.3252056], [36.8785303, 10.3248588], [36.8788726, 10.3246268], [36.8791711, 10.3243996], [36.8792107, 10.3243628], [36.8795029, 10.324128], [36.8798808, 10.3238414], [36.8801003, 10.3237066], [36.8801502, 10.3236627], [36.8805991, 10.3233083], [36.8806592, 10.3232739], [36.8807943, 10.3231926], [36.8813773, 10.32285], [36.8815502, 10.3226907], [36.8819703, 10.3223039], [36.8826439, 10.3228766], [36.882955, 10.3233232], [36.8829724, 10.3233487], [36.8834057, 10.3241878], [36.8840009, 10.3241074], [36.8841525, 10.3240923], [36.8843656, 10.3240729], [36.8847147, 10.3240243], [36.885365, 10.3237058], [36.8858434, 10.3233719], [36.8859871, 10.3232713], [36.8861823, 10.3231385], [36.8867444, 10.3227885], [36.8872314, 10.3226852], [36.8877377, 10.322594], [36.8878642, 10.3225739], [36.8879559, 10.3229856], [36.8882557, 10.3235764], [36.8883287, 10.3235952]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 5}
+            ).addTo(map_b6bdc792ab48b3cd27ced2234e8b1b0f);
+        
+    
+            poly_line_9ec5b9389e7b7aa9e4b867b622b3ecbb.bindTooltip(
+                `<div>
+                     EMS Route
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_c0385d0164720f9c0c2f3afe69b1d814 = L.marker(
+                [36.8780807, 10.3252056],
+                {
+}
+            ).addTo(map_b6bdc792ab48b3cd27ced2234e8b1b0f);
+        
+    
+            var icon_0bd0cb5a1ff0e5037dd763fb56e861f8 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_c0385d0164720f9c0c2f3afe69b1d814.bindTooltip(
+                `<div>
+                     Incident Location
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_c0385d0164720f9c0c2f3afe69b1d814.setIcon(icon_0bd0cb5a1ff0e5037dd763fb56e861f8);
+            
+    
+            var marker_798136075fd8f2373a33669ab9b01814 = L.marker(
+                [36.8883287, 10.3235952],
+                {
+}
+            ).addTo(map_b6bdc792ab48b3cd27ced2234e8b1b0f);
+        
+    
+            var icon_a2907cf49582b6725f939d884fdd25b6 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_798136075fd8f2373a33669ab9b01814.bindTooltip(
+                `<div>
+                     Best Hospital: Mongi Slim (La Marsa)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_798136075fd8f2373a33669ab9b01814.setIcon(icon_a2907cf49582b6725f939d884fdd25b6);
+            
+    
+            var marker_973a9d2255e2cd81e78b163f87774630 = L.marker(
+                [36.8065, 10.1545],
+                {
+}
+            ).addTo(map_b6bdc792ab48b3cd27ced2234e8b1b0f);
+        
+    
+            var icon_03b33c22d12d47975e903ec3cef005c0 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_973a9d2255e2cd81e78b163f87774630.bindTooltip(
+                `<div>
+                     Charles Nicolle (score: 23.4)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_973a9d2255e2cd81e78b163f87774630.setIcon(icon_03b33c22d12d47975e903ec3cef005c0);
+            
+    
+            var marker_597086f1605b81d63a961f003db17636 = L.marker(
+                [36.8015, 10.1495],
+                {
+}
+            ).addTo(map_b6bdc792ab48b3cd27ced2234e8b1b0f);
+        
+    
+            var icon_9a4696c1fdf8f1d100c1fdde0e3b757a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_597086f1605b81d63a961f003db17636.bindTooltip(
+                `<div>
+                     Rabta Hospital (score: 28.4)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_597086f1605b81d63a961f003db17636.setIcon(icon_9a4696c1fdf8f1d100c1fdde0e3b757a);
+            
+    
+            var marker_84f91ba4eb0d60936faf2c38239990e1 = L.marker(
+                [36.819, 10.1658],
+                {
+}
+            ).addTo(map_b6bdc792ab48b3cd27ced2234e8b1b0f);
+        
+    
+            var icon_a6266e7a3d20c65b353128e6c05a3152 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_84f91ba4eb0d60936faf2c38239990e1.bindTooltip(
+                `<div>
+                     Aziza Othmana (score: 26.4)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_84f91ba4eb0d60936faf2c38239990e1.setIcon(icon_a6266e7a3d20c65b353128e6c05a3152);
+            
+    
+            var marker_a3d9870d3723967e23fdb6a16bce84ab = L.marker(
+                [36.8625, 10.1956],
+                {
+}
+            ).addTo(map_b6bdc792ab48b3cd27ced2234e8b1b0f);
+        
+    
+            var icon_3f5467fe048b5e30cec85b848ec6f418 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_a3d9870d3723967e23fdb6a16bce84ab.bindTooltip(
+                `<div>
+                     Local Clinic Ariana (score: -2.0)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_a3d9870d3723967e23fdb6a16bce84ab.setIcon(icon_3f5467fe048b5e30cec85b848ec6f418);
+            
+    
+            var marker_93e24a685ec031f078753852ad08eb6a = L.marker(
+                [36.812, 10.14],
+                {
+}
+            ).addTo(map_b6bdc792ab48b3cd27ced2234e8b1b0f);
+        
+    
+            var icon_a5a75e7c83f036092ed9755228d1d750 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_93e24a685ec031f078753852ad08eb6a.bindTooltip(
+                `<div>
+                     Local Clinic Bardo (score: -1.6)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_93e24a685ec031f078753852ad08eb6a.setIcon(icon_a5a75e7c83f036092ed9755228d1d750);
+            
+</script>
+</html>
